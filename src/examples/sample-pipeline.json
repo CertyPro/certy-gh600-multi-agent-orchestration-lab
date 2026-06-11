@@ -1,0 +1,19 @@
+{
+  "description": "Expected deterministic trace for the sample task flowing through every agent.",
+  "task": {
+    "id": "GH-600-demo",
+    "type": "triage",
+    "title": "Add a multi-agent orchestration helper",
+    "status": "pending",
+    "resource": "src/feature.ts",
+    "labels": ["feature"]
+  },
+  "trace": [
+    { "step": 1, "stage": "triage", "agent": "triage" },
+    { "step": 2, "stage": "plan", "agent": "planner" },
+    { "step": 3, "stage": "code", "agent": "coding" },
+    { "step": 4, "stage": "review", "agent": "review" },
+    { "step": 5, "stage": "release", "agent": "release" }
+  ],
+  "completed": true
+}
